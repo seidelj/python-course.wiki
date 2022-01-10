@@ -75,5 +75,7 @@ conda install gh --channel conda-forge
     * When prompted for your preferred protocol for Git operations, select `HTTPS`.
     * When asked if you would like to authenticate to Git with your GitHub credentials, enter `Y`.
 
+# Using Git
 
+[Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
 
