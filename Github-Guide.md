@@ -77,5 +77,49 @@ conda install gh --channel conda-forge
 
 # Using Git
 
+I'll leave it to you follow the guide on creating your own repos.
 [Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
 
+## Updating your code
+
+Once you've created your own repo, the commands I use most often are related to updating my repo with changes.  The steps are as follows.
+
+1.  You need to index the changes.
+```
+$ git add . --all
+```
+
+2. Commit the changes with a comment 
+```
+$ git commit -m "some change or update you've made"
+```
+
+3. Push the changes to your remote repo.  The command below will take the code that exists on your local machine and put on your github.com repo.
+```
+$ git push origin main
+```
+
+## Branches
+
+Branches allow you make commits to your code without affecting the main branch.  This is a useful feature when collaborating, since your changes may initially affect code that someone else is using.  Or if you are adding a new feature to a library, you may have a development branch that you work on first so people can still use the main branch without interruption or encountering errors.
+
+When you have made changes to your code that you want commit under a new branch, for example `dev`.
+
+```
+$ git checkout dev
+$ git add . --all
+$ git commit -m "$ git commit -m "some change or update you've made for the dev branch"
+$ git push remote dev
+```
+
+When you are ready to move the changes you've made in the dev branch to the main branch you use the `merge` command.
+
+1. Switch the main branch
+```
+$ git checkout main
+```
+
+2. Merge the changes from the dev branch to the main branch.
+```
+$ git merge dev
+```
