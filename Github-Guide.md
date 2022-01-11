@@ -15,7 +15,7 @@ sudo apt install git-all
 ```
 $ git --version 
 ```
-If you don't have it installed already, it will prompt you to insall
+If you don't have it installed already, it will prompt you to install
 
 ### Windows
 
