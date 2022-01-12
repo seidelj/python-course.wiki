@@ -43,7 +43,7 @@ Full [instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/in
     A Hash will be output.  Copy that and then check it against the value given [here](https://gallery.technet.microsoft.com/PowerShell-File-Checksum-e57dcd67).
 
 3. Install and follow the prompts, accepting the default settings.
-    * if you downloaded the pkg file, you can just double the file
+    * if you downloaded the pkg file, double click the file.
     * if you downloaded the .sh file, in Terminal or iTerm run
 
     ```
