@@ -24,3 +24,33 @@ Full [instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/in
     ```
 
 # macOS
+
+Full [instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html).  Otherwise, I have copy and pasted the relevant parts below.
+
+1. Download the installer
+    * [Miniconda installer for Windows](https://conda.io/miniconda.html)  Choose the latest Miniconda installer link for your system.
+        * If you have a new M1 mack you will need to download the M1 64-bit bash
+        * Otherwise, you can download the 64-bit pkg or 64-bit bash.
+
+2. Verify installer hashes
+
+    In Terminal.app  or iTerm.app
+    ```
+    $ cd Downloads
+    $ shasum -a 256 Miniconda3-latest-MacOSX-arm64.sh
+    ```
+
+    A Hash will be output.  Copy that and then check it against the value given [here](https://gallery.technet.microsoft.com/PowerShell-File-Checksum-e57dcd67).
+
+3. Install and follow the prompts, accepting the default settings.
+    * if you downloaded the pkg file, you can just double the file
+    * if you downloaded the .sh file, in Terminal or iTerm run
+
+    ```
+    $ bash Miniconda3-latest-MacOSX-arm64.sh
+    ```
+
+4. Test your installation.  Close and reopen your Terminal or iTerm window.
+    ```
+    $ conda list
+    ```
