@@ -22,3 +22,5 @@ Full [instructions](https://docs.conda.io/projects/conda/en/latest/user-guide/in
     ```
     (base) PS > conda list
     ```
+
+# macOS
