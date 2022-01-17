@@ -79,7 +79,42 @@ conda install gh --channel conda-forge
 
 # Using Git
 
-I'll leave it to you follow the guide on creating your own repos.
+1. Create a new repository through the github.com interface in your web browser.  
+
+2. Add the repository to your local machine.
+
+```
+git clone <https link>
+```
+
+3.  Move our python files to the directory created from the git clone command.
+
+4.  Index them using git.  
+
+Add the files to be indexed
+```
+git add . --all
+```
+
+Commit the changes
+```
+git commit -m "added python files"
+```
+
+5. Push them to the remote server
+
+```
+git push origin main
+```
+
+6.  Update our readme.md
+
+7.  Update your local repo
+
+```
+git pull origin main
+```
+
 [Create a repo](https://docs.github.com/en/get-started/quickstart/create-a-repo)
 
 ## Updating your code
