@@ -40,6 +40,8 @@ git config --global user.name
 
 ## Set your email address on GitHub
 
+If you haven't created a GitHub account, you'll need to do this now.
+
 [Instruction](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-user-account/managing-email-preferences/setting-your-commit-email-address)
 
 If you haven't enabled email address privacy, you can choose which verified email address to author changes with when you edit, delete, or create files or merge a pull request on GitHub. If you enabled email address privacy, then the commit author email address cannot be changed and is <username>@users.noreply.github.com by default.
