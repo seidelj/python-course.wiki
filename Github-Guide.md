@@ -107,7 +107,7 @@ git commit -m "added python files"
 git push origin main
 ```
 
-6.  Update our readme.md
+6.  Update README.md
 
 7.  Update your local repo
 
