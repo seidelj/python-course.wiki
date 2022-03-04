@@ -23,7 +23,7 @@ conda create -n myenv python=3.8
 ## Activating an environment
 
 ```
-conda activate mien
+conda activate myenv
 ```
 
 ## Deactivate an envirnonment
